@@ -1,6 +1,167 @@
 /* Mi arte — galería */
 const WORKS = [
   {
+    "src": "img/eugenia.jpg",
+    "title": "Eugenia",
+    "cap": "Retrato en perfil",
+    "novela": "Dibujo propio",
+    "desc": "Retrato de Eugenia en perfil, dibujado con la delicadeza de un estudio académico: cabello largo con flequillo y una mirada serena, pensativa."
+  },
+  {
+    "src": "img/jenia.jpg",
+    "title": "Jenia",
+    "cap": "Hojas de otoño",
+    "novela": "Dibujo propio",
+    "desc": "Jenia sonríe entre hojas de otoño; una de ellas le cruza el ojo como una idea perdida. Color intenso y trazos expresivos."
+  },
+  {
+    "src": "img/natalia.jpg",
+    "title": "Natalia",
+    "cap": "Lápices sobre la mesa",
+    "novela": "Dibujo propio",
+    "desc": "Retrato de Natalia en pastel: larga cabellera castaña, vestido granate y la sonrisa tranquila de siempre. Sobre el fondo verde descansan los lápices que la dibujaron."
+  },
+  {
+    "src": "img/natalia2.jpg",
+    "title": "Natalia II",
+    "cap": "La mano al oído",
+    "novela": "Dibujo propio",
+    "desc": "Segundo retrato de Natalia: ojos verdes, una sonrisa leve y la mano junto al oído, como si quisiera escuchar mejor lo que viene."
+  },
+  {
+    "src": "img/bogatyr.jpg",
+    "title": "Bogatyr",
+    "cap": "El guerrero saluda",
+    "novela": "Dibujo propio",
+    "desc": "Un bogatyr de armadura azul y barba espesa saluda al frente. Boceto con tintas firmes y brillos vivos."
+  },
+  {
+    "src": "img/venecia.jpg",
+    "title": "Venecia",
+    "cap": "Luces sobre el agua",
+    "novela": "Dibujo propio",
+    "desc": "Un puente sobre el canal y las casas encendidas: colores cálidos y pinceladas sueltas hacen vibrar la noche veneciana sobre el agua."
+  },
+  {
+    "src": "img/agua-francia.jpg",
+    "title": "Agua en Francia",
+    "cap": "Paseo por el canal",
+    "novela": "Dibujo propio",
+    "desc": "Casas de entramado junto al canal, árboles en flor y gente que camina sin apuro. Dibujo a colores con trazos vivos, al estilo de los pueblos franco-europeos."
+  },
+  {
+    "src": "img/luda.jpg",
+    "title": "Luda",
+    "cap": "Sonrisa pelirroja",
+    "novela": "Dibujo propio",
+    "desc": "Retrato de Luda, pelirroja y sonriente, dibujado con lápices y pastel sobre un fondo verde sencillo."
+  },
+  {
+    "src": "img/lucie.jpg",
+    "title": "Lucie",
+    "cap": "Retrato en tinta azul",
+    "novela": "Dibujo propio",
+    "desc": "Lucie, sonriendo, dibujada íntegramente con bolígrafo azul: trazo rápido, expresivo y con carácter."
+  },
+  {
+    "src": "img/messi.jpg",
+    "title": "Messi",
+    "cap": "Perfil albiceleste",
+    "novela": "Dibujo propio",
+    "desc": "Boceto del número 10 argentino: perfil con barba y camiseta albiceleste, líneas rápidas y un toque de acuarela."
+  },
+  {
+    "src": "img/moscu.jpg",
+    "title": "Moscú",
+    "cap": "La Plaza Roja",
+    "novela": "Dibujo propio",
+    "desc": "La torre Spasskaya del Kremlin y la catedral de San Basilio, dibujadas con rojos, azules y violetas eléctricos: Moscú al estilo del artista."
+  },
+  {
+    "src": "img/nadia.jpg",
+    "title": "Nadia",
+    "cap": "La flor frente al rostro",
+    "novela": "Dibujo propio",
+    "desc": "Nadia, de flequillo recto y cabello oscuro, sostiene una flor brillante frente a la cara; dibujo en color con sombras expresivas."
+  },
+  {
+    "src": "img/petersburgo.jpg",
+    "title": "San Petersburgo en invierno",
+    "cap": "Viento sobre las torres",
+    "novela": "Dibujo propio",
+    "desc": "Un campanario entre tejados puntiagudos, dibujado con trazos rojos y azules que parecen arrastrados por el viento del invierno petrogradense."
+  },
+  {
+    "src": "img/metro.jpg",
+    "title": "Fallo en el metro",
+    "cap": "El vagón que sonríe",
+    "novela": "Dibujo propio",
+    "desc": "Un vagón de metro con pasajeros de caricatura: cada uno con su humor, entre la risa y la resignación. Síntoma clásico del subte."
+  },
+  {
+    "src": "img/tango.jpg",
+    "title": "Tango",
+    "cap": "Un abrazo cerrado",
+    "novela": "Dibujo propio",
+    "desc": "Pareja bailando tango en un abrazo cerrado; tinta y tramado a mano, sin color. Toda la intensidad del milonguero en dos figuras."
+  },
+  {
+    "src": "img/usadba.jpg",
+    "title": "La casa del escritor",
+    "cap": "Verde alrededor",
+    "novela": "Dibujo propio",
+    "desc": "Una casa de dos pisos con veranda, perdida entre árboles y verde: la quinta soñada donde un escritor se recluye a escribir."
+  },
+  {
+    "src": "img/ave-fenix.webp",
+    "title": "Ave Fénix",
+    "cap": "Vuelo de brasas",
+    "novela": "Dibujo propio",
+    "desc": "Un fénix en pleno vuelo, plumas naranjas contra un cielo oscuro sembrado de chispas; ilustración digital expresiva."
+  },
+  {
+    "src": "img/champu.webp",
+    "title": "Sumergible",
+    "cap": "Reaparición en el mar",
+    "novela": "Dibujo propio",
+    "desc": "Una cápsula subacuática futurista sube a la superficie: mar, nubes y una luz fría. Concept-art con paleta azul y blanca."
+  },
+  {
+    "src": "img/chica-ave.webp",
+    "title": "La chica y el ave",
+    "cap": "Mirando hacia arriba",
+    "novela": "Dibujo propio",
+    "desc": "Una niña pequeña observa, quieta, a una gran ave oscura que la sobrevuela. Tramos sencillos, colores difuminados, aire de cuento."
+  },
+  {
+    "src": "img/chica-dragon.webp",
+    "title": "La sirena y el dragón",
+    "cap": "Marea dorada",
+    "novela": "Dibujo propio",
+    "desc": "Una sirena flota en el agua mirando a un dragón dorado de crin de fuego; montes de niebla y criaturas marinas completan la escena."
+  },
+  {
+    "src": "img/chica-espada.webp",
+    "title": "Chica con espada",
+    "cap": "Calma antes del asalto",
+    "novela": "Dibujo propio",
+    "desc": "Una chica pelirroja sostiene una espada casi tan grande como ella, serena y lista. Boceto con color apagado y líneas vivas."
+  },
+  {
+    "src": "img/grifo.webp",
+    "title": "El grifo",
+    "cap": "El centinela del acantilado",
+    "novela": "Dibujo propio",
+    "desc": "Un grifo — mitad león, mitad águila — de centinela sobre la roca; esbozo a mano con acuarelas suaves al fondo."
+  },
+  {
+    "src": "img/muneco.webp",
+    "title": "Muñeco de nieve",
+    "cap": "Gorra roja en el campo",
+    "novela": "Dibujo propio",
+    "desc": "Un muñeco de nieve de gorra roja, con zanahoria y ramas de brazos, en un campo nevado; detrás, una casita con humo. Escena cálida y amable."
+  },
+  {
     "src": "img/faro-en-la-niebla.jpg",
     "title": "Faro en la niebla",
     "cap": "La bahía al anochecer",
